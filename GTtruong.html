@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THPT Ngọc Hồi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Be Vietnam Pro', sans-serif;
+}
+
+body{
+    line-height:1.6;
+    scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url("https://scontent.fhan2-5.fna.fbcdn.net/v/t39.30808-6/671139844_1393260192846639_5030391470394079042_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHWu3DFz3ks-AichLrMkX2IAWUVaq89PA8BZRVqrz08D5FfVtAJIltqKdO75Hx8by-15aVmFUuh37-UwgTnacF8&_nc_ohc=1xRwMJh5I6MQ7kNvwEODKWt&_nc_oc=AdoczkRhFG3OZ907BKhUH3V3HtcuoADRr7z9JQXQku9d01KXoDcfa0SrEPHkkOLh1CqqHZJba5VqU4QLXKi9isRC&_nc_zt=23&_nc_ht=scontent.fhan2-5.fna&_nc_gid=mzyLf7PPl1j3Z1ZA1KWDrA&_nc_ss=7a3a8&oh=00_Af2Us8YBWM6jaDl_kBDISumE_wY8zZSrdr20rBGhqjGolA&oe=69ED8597");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.btn{
+    margin-top:20px;
+    display:inline-block;
+    padding:12px 25px;
+    background:#ff5252;
+    color:white;
+    border-radius:25px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ff1744;
+}
+
+/* SECTION */
+section{
+    padding:70px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+h2{
+    color:#11452F;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* IMAGE */
+.image{
+    width:100%;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+/* QR */
+.qr{
+    text-align:center;
+    background:#f5f5f5;
+    border-radius:15px;
+}
+
+.qr img{
+    width:220px;
+    margin-top:20px;
+    padding:10px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.qr img:hover{
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* ANIMATION */
+.fade{
+    opacity:0;
+    transform:translateY(30px);
+    transition:1s;
+}
+
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>TỰ HÀO THPT NGỌC HỒI</h1>
+        <p>60 NĂM XÂY DỰNG & PHÁT TRIỂN</p>
+        <a href="#about" class="btn">Khám phá</a>
+    </div>
+</header>
+
+<section id="about" class="fade">
+    <h2>Giới thiệu</h2>
+    <p>
+        Trải qua 60 năm (1966–2026), Trường THPT Ngọc Hồi là nơi chắp cánh cho nhiều thế hệ học sinh,
+        không ngừng đổi mới để trở thành môi trường giáo dục hiện đại, năng động.
+    </p>
+    <img class="image" src="https://scontent.fhan2-5.fna.fbcdn.net/v/t39.30808-6/639916756_1349100887262570_8489721310998835579_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFin0Z768fw-HdwCjpE_KUzwL3zfyYJoCXAvfN_JgmgJXpV8uGL42f2j5ydfSP-uH5Mk_E6eVanNCspmasmNsHK&_nc_ohc=WqX7VhLp2PYQ7kNvwGoP8nM&_nc_oc=Adp4zB8IyuVgo3SI4xC_Bx1VwxgzAmVBQdaSV76UrR0g5JWw_1KJP3FvZdH62Xh7DcmzVhP9Em0myWWPaXbtxEKj&_nc_zt=23&_nc_ht=scontent.fhan2-5.fna&_nc_gid=RVsEp0PKwnzsDEclY9s3HA&_nc_ss=7a3a8&oh=00_Af2X0QMEA8ol3tnqOEEhJ8BEflE8YGlmQrIF-IgP1NjApg&oe=69ED8468">
+</section>
+
+<section class="fade">
+    <h2>Cơ sở vật chất</h2>
+    <div class="grid">
+        <div class="card">Bước chân vào khuôn viên trường, học sinh sẽ cảm nhận rõ ràng một môi trường học tập năng động và đầy cảm hứng. Hệ thống phòng học được đầu tư khang trang, trang bị đầy đủ thiết bị dạy học hiện đại, điều hòa, mang đến không gian học tập thoải mái, hiệu quả. </div>
+        <img class="image" src="https://scontent.fhan2-3.fna.fbcdn.net/v/t39.30808-6/658993403_1375708604601798_3031441419169627491_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFvMzyzjuzmKyWbUR75_jBC10cBdNspBy_XRwF02ykHL4gN0HzkrwL6ZyeijlQQ4106QHz2PHVrroRMlWxNQ585&_nc_ohc=FEyvhcfCEnYQ7kNvwFO0wwR&_nc_oc=Adodf82_GdN72RiLQXNFAc1uze6vfDWnjrFNCn1C_1FHxjXeRV8FWnY0Mf2RboCRtOtgNfKBdO_y5vJgsJRB1drA&_nc_zt=23&_nc_ht=scontent.fhan2-3.fna&_nc_gid=DClGj9JVCNw6k7fwIvMj3g&_nc_ss=7a3a8&oh=00_Af3b1Jx3xgVNY5GFQO4IUXvE5fdxDQlTFF5KQvhmCk8egg&oe=69ED7948">
+        <div class="card">  Các phòng học chức năng được thiết kế chuyên biệt, giúp học sinh phát huy tối đa năng lực ở nhiều lĩnh vực khác nhau. Thư viện nhà trường là “kho tri thức mở” với hàng nghìn đầu sách phong phú, trở thành điểm đến quen thuộc cho những ai yêu thích khám phá và học hỏi.</div>
+        <img class="image" src="https://scontent.fhan2-5.fna.fbcdn.net/v/t39.30808-6/657363649_1375709037935088_2386432648335928193_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFbjkroof5sWwiEqNww6GHJ2L6Zj10bvPbYvpmPXRu89u8Zz6e6BGkqnUqRvvUATbIyYJZ7Lw1MDDVUy6k-6mHQ&_nc_ohc=c-wa58-kSuAQ7kNvwF9O1hT&_nc_oc=Adr0aQ98JiJLxVDBskghXWb9usNoH3I0z4fpeFZMLLuhShEc9J4cQAQ-JoCYoaJVSm37rbKOXjxwzSmbbCJzXF8L&_nc_zt=23&_nc_ht=scontent.fhan2-5.fna&_nc_gid=TnrZWdn2033vT_GLO-e9Ug&_nc_ss=7a3a8&oh=00_Af09a2Um53pr88uALUK8G4W6ENqp-QJ1W8ox-MlbE9XixA&oe=69ED7510">
+    </div>
+</section>
+
+<section class="fade">
+    <h2>Hoạt động học sinh</h2>
+    <div class="grid">
+        <div class="card"> Không chỉ chú trọng học tập, Trường THPT Ngọc Hồi còn tạo điều kiện để học sinh phát triển toàn diện về thể chất và kỹ năng. Nhà thể chất đa năng, sân trường rộng rãi, thoáng mát là nơi diễn ra các hoạt động thể thao, ngoại khóa sôi nổi. Sân khấu hiện đại với màn hình LED ấn tượng giúp các sự kiện, chương trình văn nghệ, hoạt động trải nghiệm trở nên chuyên nghiệp và đáng nhớ hơn bao giờ hết. Khu vực căng tin thân thiện, sạch sẽ cũng là nơi học sinh thư giãn, gắn kết và tạo nên những kỷ niệm đẹp của tuổi học trò.</div>
+         <img class="image" src="https://scontent.fhan20-1.fna.fbcdn.net/v/t39.30808-6/546870244_1209863861186274_1841679296132028292_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGf_1KsuRtylsPLISHQCvKrYuKIsd-tQDpi4oix361AOuN5ezzH9apzk4s87xkNz0vzKruAxnOKffQOODVbN3jy&_nc_ohc=oacwzilvrqQQ7kNvwF9-aDT&_nc_oc=AdrpJIqmrKPZbpLgl9U9d9hwxIegig2HGRXoCwZewgXBU0rE7pAZSEwvoxNVtyqtqqNCd3MbSQBpzHr9XBrBovGL&_nc_zt=23&_nc_ht=scontent.fhan20-1.fna&_nc_gid=DG5HtZzFPiCKD8_lT0dAUQ&_nc_ss=7a3a8&oh=00_Af0wAGt9ya4yooGdQFNq9alWTQZyHWWpHF0sCOJfaR2w7g&oe=69ED8597">
+    </div>
+</section>
+
+<section class="qr fade">
+    <h2>Quét QR Code</h2>
+    <p>Xem đầy đủ nội dung giới thiệu</p>
+    <img src="qr.png" alt="QR Code">
+</section>
+
+<footer>
+    <p>© 2026 THPT Ngọc Hồi - Hà Nội</p>
+</footer>
+
+<script>
+const fades = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+    fades.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 100){
+            el.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
